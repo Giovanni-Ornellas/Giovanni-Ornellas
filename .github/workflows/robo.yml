@@ -1,0 +1,45 @@
+# Gera o robozinho do README (ferramentas/robo_contribuicoes.py) a partir do gráfico de contribuições e publica
+# os SVGs na branch "output", que o README lê. A branch é recriada a cada execução (um único commit), para não
+# acumular histórico de imagens.
+name: Robô das contribuições
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # todo dia, 03h17 em Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ferramentas/robo_contribuicoes.py
+      - .github/workflows/robo.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: robo
+  cancel-in-progress: true
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Gerar os SVGs (tema escuro e claro)
+        run: |
+          python3 -I ferramentas/robo_contribuicoes.py --usuario "${{ github.repository_owner }}" --tema escuro --saida dist/robo-escuro.svg
+          python3 -I ferramentas/robo_contribuicoes.py --usuario "${{ github.repository_owner }}" --tema claro --saida dist/robo-claro.svg
+
+      - name: Publicar na branch output
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add robo-escuro.svg robo-claro.svg
+          git commit -q -m "Robô das contribuições: $(date -u +%F)"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" output
