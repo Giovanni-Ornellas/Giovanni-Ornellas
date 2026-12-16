@@ -39,7 +39,15 @@ def main():
         except Exception as e:  # noqa: BLE001 — relatório: qualquer falha conta
             falhas += 1
             print(f"FALHOU    {url[:110]}\n          {e}")
-    print(f"{len(urls)} imagens, {falhas} falha(s)")
+    # imagens guardadas no próprio repositório (caminho relativo ao README)
+    locais = sorted(set(re.findall(r'(?:src|srcset)="(?!https?://)([^"]+)"', texto)))
+    for caminho in locais:
+        if (README.parent / caminho).is_file():
+            print(f"OK        {caminho}")
+        else:
+            falhas += 1
+            print(f"FALHOU    {caminho}\n          arquivo não existe no repositório")
+    print(f"{len(urls) + len(locais)} imagens, {falhas} falha(s)")
     sys.exit(1 if falhas else 0)
 
 

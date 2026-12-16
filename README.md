@@ -32,7 +32,7 @@ Desenvolvo software com inteligência artificial e venho da robótica: já fiz r
 <p align="center"><b>IA e dados</b><br><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, scikit-learn, OpenCV"></p>
 <p align="center"><b>Robótica e embarcados</b><br><img src="https://skillicons.dev/icons?i=ros,arduino,raspberrypi&theme=dark" alt="ROS2, Arduino, Raspberry Pi"></p>
 <p align="center"><b>Web e back-end</b><br><img src="https://skillicons.dev/icons?i=react,bun,postgres,astro&theme=dark" alt="React, Bun, PostgreSQL, Astro"></p>
-<p align="center"><b>Ferramentas</b><br><img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark" alt="Git, GitHub, Linux, VS Code"></p>
+<p align="center"><b>Ferramentas</b><br><img src="https://skillicons.dev/icons?i=git,github,linux,vscode&theme=dark" alt="Git, GitHub, Linux, VS Code"> &nbsp;<img src="assets/orca.png" width="48" height="48" alt="Orca" title="Orca"></p>
 
 ## 📊 No GitHub
 
