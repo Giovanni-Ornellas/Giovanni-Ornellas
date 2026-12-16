@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://giovanni-ornellas.github.io/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=8FA2FF&center=true&vCenter=true&width=640&lines=Agentes+de+IA+com+modelos+de+linguagem;Rob%C3%B3tica+aut%C3%B4noma+com+ROS2;Percep%C3%A7%C3%A3o+e+navega%C3%A7%C3%A3o+de+rob%C3%B4s;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+na+UFRJ" alt="Agentes de IA com modelos de linguagem · Robótica autônoma com ROS2 · Percepção e navegação de robôs · Ciência da Computação na UFRJ">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=8FA2FF&center=true&vCenter=true&width=640&lines=Agentes+de+IA+com+modelos+de+linguagem;Rob%C3%B3tica+aut%C3%B4noma+com+ROS2;Percep%C3%A7%C3%A3o+e+navega%C3%A7%C3%A3o+de+rob%C3%B4s;Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o+na+UFRJ;Engenharia+de+Software+na+42+Rio" alt="Agentes de IA com modelos de linguagem · Robótica autônoma com ROS2 · Percepção e navegação de robôs · Ciência da Computação na UFRJ · Engenharia de Software na 42 Rio">
   </a>
 </p>
 
@@ -14,7 +14,7 @@
 
 <sub><b>EN</b> · Software engineer focused on AI, with a background in autonomous robotics. <a href="https://giovanni-ornellas.github.io/en/">Portfolio in English →</a></sub>
 
-## 👋 Olá! Eu sou o Giovanni
+## 👋 Sobre mim
 
 Desenvolvo software com inteligência artificial e venho da robótica: já programei robôs que andam sozinhos e mapeiam o ambiente; hoje construo agentes que conversam, consultam documentos e tomam decisões.
 
@@ -45,7 +45,7 @@ Desenvolvo software com inteligência artificial e venho da robótica: já progr
 
 <p align="center">
   <picture><img height="165" src="https://github-readme-stats.vercel.app/api?username=Giovanni-Ornellas&show_icons=true&hide_border=true&bg_color=0d1117&title_color=8fa2ff&icon_color=8fa2ff&text_color=c9d1d9&locale=pt-br&rank_icon=github" alt="Estatísticas do GitHub"></picture>
-  <picture><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Giovanni-Ornellas&layout=compact&hide_border=true&bg_color=0d1117&title_color=8fa2ff&text_color=c9d1d9&locale=pt-br" alt="Linguagens mais usadas"></picture>
+  <picture><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Giovanni-Ornellas&layout=donut&hide_border=true&bg_color=0d1117&title_color=8fa2ff&text_color=c9d1d9&locale=pt-br" alt="Linguagens mais usadas"></picture>
 </p>
 <p align="center">
   <picture><img src="https://streak-stats.demolab.com?user=Giovanni-Ornellas&hide_border=true&background=0d1117&ring=8fa2ff&fire=8fa2ff&currStreakLabel=8fa2ff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=30363d&locale=pt_BR" alt="Sequência de contribuições"></picture>
